@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="Portfolio of Waïl Zemouri, Applied Informatics student focused on networking, security, AI integration and web development." id="meta-description">
+<title>Waïl Zemouri — IT Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#111a2e;--panel2:#151f36;--text:#edf2ff;--muted:#a5b2cc;--accent:#75e0c1;--line:#26334e;--blue:#91b9ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b3150 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid #ffffff12}.brand{font-weight:800;letter-spacing:-.04em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:.92rem}.navlinks a:hover,.textlink:hover{color:var(--accent)}
+.hero{padding:92px 0 76px;display:grid;grid-template-columns:1.4fr .8fr;gap:50px;align-items:center}.eyebrow{color:var(--accent);font-size:.82rem;font-weight:750;text-transform:uppercase;letter-spacing:.16em}.hero h1{font-size:clamp(2.8rem,6vw,5.2rem);line-height:1.02;letter-spacing:-.065em;margin:16px 0 20px}.hero h1 em{font-style:normal;color:var(--accent)}.intro{max-width:620px;color:var(--muted);font-size:1.12rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 17px;border-radius:10px;font-weight:700;border:1px solid var(--line);display:inline-flex;align-items:center;gap:9px}.btn.primary{background:var(--accent);color:#07131a;border-color:var(--accent)}.btn:hover{transform:translateY(-2px);transition:.18s}.terminal{background:#080d19e8;border:1px solid #2a3b59;border-radius:18px;box-shadow:0 25px 70px #0005;overflow:hidden;transform:rotate(1deg)}.termbar{padding:13px 16px;border-bottom:1px solid #26334e;display:flex;gap:7px}.dot{width:9px;height:9px;border-radius:50%;background:#51617d}.termcontent{padding:22px;font:13px/2 ui-monospace,SFMono-Regular,Menlo,monospace;color:#b8c6df}.termcontent .green{color:var(--accent)}.termcontent .blue{color:var(--blue)}.termcontent .indent{padding-left:18px}
+section{padding:64px 0;border-top:1px solid #ffffff10}.sectionhead{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:28px}.sectionhead h2{font-size:clamp(1.8rem,4vw,2.5rem);letter-spacing:-.045em;margin:4px 0}.sectionhead p{color:var(--muted);margin:0;max-width:430px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:linear-gradient(145deg,var(--panel),#0f1729);border:1px solid var(--line);border-radius:16px;padding:24px;min-height:220px;display:flex;flex-direction:column}.card:hover{border-color:#75e0c188;transform:translateY(-3px);transition:.2s}.cardtop{display:flex;justify-content:space-between;align-items:center;gap:12px}.number{color:var(--accent);font: .9rem ui-monospace,monospace}.arrow{color:var(--muted)}.card h3{margin:17px 0 8px;font-size:1.2rem}.card p{color:var(--muted);margin:0 0 20px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tag{font-size:.76rem;padding:4px 9px;border:1px solid #34425e;border-radius:999px;color:#c9d5e9}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.skill h3{font-size:1rem;margin:0 0 12px;color:var(--accent)}.skill p{font-size:.9rem;color:var(--muted);margin:0}
+.timeline{display:grid;grid-template-columns:190px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}.timeline:last-child{border:0}.time{color:var(--accent);font-size:.88rem}.timeline h3{margin:0 0 5px}.timeline p{color:var(--muted);margin:0}
+.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.aboutbox{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:16px}.aboutbox h3{margin-top:0}.aboutbox p{color:var(--muted)}.language{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}.language:last-child{border:0}
+.contact{background:linear-gradient(130deg,#172b3e,#10182b);border:1px solid #2b4b5b;border-radius:20px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:24px}.contact h2{font-size:2rem;letter-spacing:-.04em;margin:0 0 6px}.contact p{color:var(--muted);margin:0}.contactlinks{display:flex;gap:10px;flex-wrap:wrap}
+.contact-dialog{width:min(420px,calc(100% - 28px));padding:0;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:16px;box-shadow:0 25px 70px #0008}.contact-dialog::backdrop{background:#0009}.contact-dialog-content{padding:28px}.contact-dialog h2{margin:0 0 6px}.contact-dialog p{color:var(--muted);margin:0 0 20px}.contact-details{display:grid;gap:10px}.contact-details a{padding:12px 14px;border:1px solid var(--line);border-radius:10px;color:var(--text)}.contact-details a:hover{border-color:var(--accent);color:var(--accent)}.dialog-close{margin-top:20px;background:transparent;color:var(--muted);cursor:pointer}
+footer{padding:28px 0;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:15px}
+.language-switch select{background:var(--panel);border:1px solid var(--line);border-radius:8px;color:var(--text);font:inherit;font-size:.82rem;padding:6px 8px;cursor:pointer}.language-switch select:focus{outline:2px solid var(--accent);outline-offset:2px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:65px 0 55px;gap:34px}.terminal{transform:none}.navlinks{gap:12px;font-size:.82rem}.navlinks a:nth-child(2){display:none}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.sectionhead{display:block}.sectionhead p{margin-top:8px}.contact{display:block}.contactlinks{margin-top:22px}.timeline{grid-template-columns:1fr;gap:5px}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1080px)}.navlinks{gap:10px}.navlinks a:nth-child(3){display:none}.cards,.aboutgrid{grid-template-columns:1fr}.card{min-height:unset}.hero h1{font-size:3.1rem}.contact{padding:24px}footer{display:block}footer span{display:block;margin-top:5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main navigation">
+    <a class="brand" href="#top">WZ<span>.</span></a>
+    <div class="navlinks"><a href="#projects" data-i18n="navProjects">Projects</a><a href="#skills" data-i18n="navSkills">Skills</a><a href="#about" data-i18n="navAbout">About</a><a href="#contact" data-i18n="navContact">Contact</a><label class="language-switch"><span class="sr-only">Language</span><select id="language-select" aria-label="Language"><option value="en">English</option><option value="fr">Français</option><option value="nl">Nederlands</option></select></label></div>
+  </nav>
+  <main id="top">
+    <header class="hero">
+      <div>
+        <div class="eyebrow" data-i18n="eyebrow">Applied Informatics · Brussels, Belgium</div>
+        <h1><span data-i18n="heroTitle">Building useful tech.</span><br><em data-i18n="heroSubtitle">Securing what matters.</em></h1>
+        <p class="intro" data-i18n="intro">I'm Waïl Zemouri, a final-year Applied Informatics student at Erasmushogeschool Brussel. I'm looking for a 3-month IT internship starting February 2027, with interests in network security, software development and AI integration.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects"><span data-i18n="exploreWork">Explore my work</span> <span aria-hidden="true">↘</span></a>
+          <a class="btn" href="#contact-dialog" data-i18n="contactMe" data-open-contact>Contact me <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="terminal" aria-label="Code-inspired profile card">
+        <div class="termbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div class="termcontent">
+          <div><span class="blue">const</span> developer = {</div>
+          <div class="indent">name: <span class="green">"Waïl Zemouri"</span>,</div>
+          <div class="indent">focus: [</div>
+          <div class="indent">  <span class="green">"Network security"</span>,</div>
+          <div class="indent">  <span class="green">"AI integration"</span>,</div>
+          <div class="indent">  <span class="green">"Web development"</span></div>
+          <div class="indent">],</div>
+          <div class="indent">openToInternship: <span class="blue">true</span></div>
+          <div>};</div>
+          <div style="margin-top:14px;color:#7184a4">// Always learning. Always building.</div>
+        </div>
+      </div>
+    </header>
+
+    <section id="projects">
+      <div class="sectionhead"><div><div class="eyebrow" data-i18n="selectedWork">Selected work</div><h2 data-i18n="projectsTitle">Projects I've contributed to</h2></div><p data-i18n="projectsIntro">Practical team projects across network design, integrations, AI-assisted tools and frontend development.</p></div>
+      <div class="cards">
+        <article class="card"><div class="cardtop"><span class="number">01 / <span data-i18n="networking">NETWORKING</span></span><span class="arrow">↗</span></div><h3>Network Project — Isabel NV</h3><p data-i18n="project1">Helped design a network from scratch, compared Cisco and non-Cisco options, and simulated the selected design in GNS3. Took a team-lead role with a focus on network security.</p><div class="tags"><span class="tag">GNS3</span><span class="tag">VLANs</span><span class="tag">OSPF</span><span class="tag">ACLs</span></div></article>
+        <a class="card" href="https://github.com/tombomeke-ehb/Contract-Companion" target="_blank" rel="noopener noreferrer" aria-label="Open Contract Companion GitHub repository"><div class="cardtop"><span class="number">02 / <span data-i18n="aiBackend">AI & BACKEND</span></span><span class="arrow">↗</span></div><h3>Contract Companion</h3><p data-i18n="project2">Contributed to backend and admin development for an AI-assisted contract analysis tool, including risk detection and follow-up support.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">SQLite</span><span class="tag">Google Document AI</span><span class="tag">OpenAI GPT</span></div></a>
+        <a class="card" href="https://github.com/Integration-Project-2026-Groep-2/CRM" target="_blank" rel="noopener noreferrer" aria-label="Open CRM Integration Project GitHub repository"><div class="cardtop"><span class="number">03 / <span data-i18n="integration">INTEGRATION</span></span><span class="arrow">↗</span></div><h3>CRM Integration Project</h3><p data-i18n="project3">Worked on sender/receiver components for system integration, contributed to CRM documentation, and supported the frontend team.</p><div class="tags"><span class="tag">Python</span><span class="tag">Salesforce</span><span class="tag">RabbitMQ</span></div></a>
+        <a class="card" href="https://github.com/nasrlol/programming-project-studirect" target="_blank" rel="noopener noreferrer" aria-label="Open StuDirect GitHub repository"><div class="cardtop"><span class="number">04 / <span data-i18n="frontend">FRONTEND</span></span><span class="arrow">↗</span></div><h3>StuDirect</h3><p data-i18n="project4">Designed and developed the frontend of a web app matching students with companies for Career Launch, with profiles, swiping and chat.</p><div class="tags"><span class="tag">Laravel</span><span class="tag">Blade</span><span class="tag">Vite.js</span><span class="tag">MySQL</span></div></a>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="sectionhead"><div><div class="eyebrow" data-i18n="toolkit">My toolkit</div><h2 data-i18n="skillsTitle">Skills & technologies</h2></div><p data-i18n="skillsIntro">A broad foundation across software, networks, systems and integrations.</p></div>
+      <div class="skills">
+        <div class="skill"><h3 data-i18n="programming">Programming</h3><p>Java, C#, JavaScript, PHP (Laravel Blade), HTML/CSS, SQL, Vue.js</p></div>
+        <div class="skill"><h3 data-i18n="networkingTitle">Networking</h3><p>TCP/IP, DNS, DHCP, subnetting, VLANs, OSPF, ACLs</p></div>
+        <div class="skill"><h3 data-i18n="toolsSystems">Tools & systems</h3><p>Windows, Linux, Docker, Packet Tracer, GNS3, Git/GitHub, Trello, ESLint</p></div>
+        <div class="skill"><h3 data-i18n="aiIntegration">AI & integration</h3><p>OpenAI GPT, Google Document AI, RabbitMQ, Salesforce</p></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="sectionhead"><div><div class="eyebrow" data-i18n="aboutEyebrow">A little about me</div><h2 data-i18n="aboutTitle">Curious by nature</h2></div></div>
+      <div class="aboutgrid">
+        <div class="aboutbox"><h3 data-i18n="education">Education & experience</h3><div class="timeline"><div class="time" data-i18n="expected">Expected 2027</div><div><h3 data-i18n="appliedInformatics">Applied Informatics</h3><p data-i18n="degree">Professional Bachelor’s · Erasmushogeschool Brussel</p></div></div><div class="timeline"><div class="time" data-i18n="oneYear">1 year</div><div><h3 data-i18n="jobTitle">Digital Operations Student Employee</h3><p data-i18n="jobDescription">Hawaiian Poke Bowl — answered phone calls and resolved support tickets.</p></div></div></div>
+        <div class="aboutbox"><h3 data-i18n="languagesInterests">Languages & interests</h3><div class="language"><span data-i18n="french">French</span><strong data-i18n="native">Native</strong></div><div class="language"><span data-i18n="dutch">Dutch</span><strong data-i18n="fluent">Fluent</strong></div><div class="language"><span data-i18n="english">English</span><strong data-i18n="fluent">Fluent</strong></div><p data-i18n="interests">I enjoy network security, AI agents and generative AI, and disassembling and independently attempting to repair computers and phones.</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact"><div><div class="eyebrow" data-i18n="connect">Let's connect</div><h2 data-i18n="contactTitle">Have an internship opportunity?</h2><p data-i18n="contactIntro">I'm seeking a 3-month IT internship from February 2027.</p></div><div class="contactlinks"><a class="btn primary" href="#contact-dialog" data-i18n="contactMe" data-open-contact>Contact me</a><a class="btn" href="mailto:zemouri.wail@gmail.com"><span data-i18n="emailMe">Email me</span> ↗</a></div></div>
+    </section>
+  </main>
+  <footer><span>© <span id="year">2026</span> Waïl Zemouri</span><span data-i18n="footerTagline">Designed with curiosity and a little bit of code.</span></footer>
+</div>
+<dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-dialog-title">
+  <div class="contact-dialog-content">
+    <h2 id="contact-dialog-title" data-i18n="contactDetailsTitle">Contact details</h2>
+    <p data-i18n="contactDetailsIntro">You can reach me through these channels.</p>
+    <div class="contact-details">
+      <a href="mailto:zemouri.wail@gmail.com" data-i18n="contactEmail">zemouri.wail@gmail.com</a>
+      <a href="tel:+32486271525" data-i18n="contactPhone">+32 486 27 15 25</a>
+      <a href="https://www.linkedin.com/in/wa%C3%AFl-zemouri-571062361" target="_blank" rel="noopener noreferrer" data-i18n="contactLinkedIn">LinkedIn profile</a>
+    </div>
+    <button class="btn dialog-close" type="button" data-i18n="close" data-close-contact>Close</button>
+  </div>
+</dialog>
+<script>
+const translations = {
+  en: {
+    navProjects:'Projects',navSkills:'Skills',navAbout:'About',navContact:'Contact',language:'Language',eyebrow:'Applied Informatics · Brussels, Belgium',heroTitle:'Building useful tech.',heroSubtitle:'Securing what matters.',intro:"I'm Waïl Zemouri, a final-year Applied Informatics student at Erasmushogeschool Brussel. I'm looking for a 3-month IT internship starting February 2027, with interests in network security, software development and AI integration.",exploreWork:'Explore my work',contactMe:'Contact me',selectedWork:'Selected work',projectsTitle:"Projects I've contributed to",projectsIntro:'Practical team projects across network design, integrations, AI-assisted tools and frontend development.',networking:'NETWORKING',aiBackend:'AI & BACKEND',integration:'INTEGRATION',frontend:'FRONTEND',project1:'Helped design a network from scratch, compared Cisco and non-Cisco options, and simulated the selected design in GNS3. Took a team-lead role with a focus on network security.',project2:'Contributed to backend and admin development for an AI-assisted contract analysis tool, including risk detection and follow-up support.',project3:'Worked on sender/receiver components for system integration, contributed to CRM documentation, and supported the frontend team.',project4:'Designed and developed the frontend of a web app matching students with companies for Career Launch, with profiles, swiping and chat.',toolkit:'My toolkit',skillsTitle:'Skills & technologies',skillsIntro:'A broad foundation across software, networks, systems and integrations.',programming:'Programming',networkingTitle:'Networking',toolsSystems:'Tools & systems',aiIntegration:'AI & integration',aboutEyebrow:'A little about me',aboutTitle:'Curious by nature',education:'Education & experience',appliedInformatics:'Applied Informatics',expected:'Expected 2027',degree:'Professional Bachelor’s · Erasmushogeschool Brussel',oneYear:'1 year',jobTitle:'Digital Operations Student Employee',jobDescription:'Hawaiian Poke Bowl — answered phone calls and resolved support tickets.',languagesInterests:'Languages & interests',french:'French',dutch:'Dutch',english:'English',native:'Native',fluent:'Fluent',interests:'I enjoy network security, AI agents and generative AI, and disassembling and independently attempting to repair computers and phones.',connect:"Let's connect",contactTitle:'Have an internship opportunity?',contactIntro:"I'm seeking a 3-month IT internship from February 2027.",emailMe:'Email me',callMe:'Call me',contactDetailsTitle:'Contact details',contactDetailsIntro:'You can reach me through these channels.',contactLinkedIn:'LinkedIn profile',close:'Close',footerTagline:'Designed with curiosity and a little bit of code.'
+  },
+  fr: {
+    navProjects:'Projets',navSkills:'Compétences',navAbout:'À propos',navContact:'Contact',language:'Langue',eyebrow:'Informatique appliquée · Bruxelles, Belgique',heroTitle:'Créer une technologie utile.',heroSubtitle:'Protéger l’essentiel.',intro:'Je suis Waïl Zemouri, étudiant en dernière année d’informatique appliquée à l’Erasmushogeschool Brussel. Je recherche un stage informatique de 3 mois à partir de février 2027, avec un intérêt pour la sécurité des réseaux, le développement logiciel et l’intégration de l’IA.',exploreWork:'Découvrir mes projets',contactMe:'Me contacter',selectedWork:'Projets sélectionnés',projectsTitle:'Les projets auxquels j’ai contribué',projectsIntro:'Des projets d’équipe concrets en conception réseau, intégration, outils assistés par IA et développement frontend.',networking:'RÉSEAUX',aiBackend:'IA & BACKEND',integration:'INTÉGRATION',frontend:'FRONTEND',project1:'J’ai participé à la conception d’un réseau à partir de zéro, comparé des solutions Cisco et non-Cisco, puis simulé la solution retenue dans GNS3. J’ai également assuré un rôle de responsable d’équipe avec un accent sur la sécurité réseau.',project2:'J’ai contribué au développement du backend et de l’administration d’un outil d’analyse de contrats assisté par IA, avec détection des risques et suivi.',project3:'J’ai travaillé sur les composants émetteur/récepteur pour l’intégration des systèmes, contribué à la documentation CRM et soutenu l’équipe frontend.',project4:'J’ai conçu et développé le frontend d’une application mettant en relation des étudiants et des entreprises pour Career Launch, avec profils, swipe et chat.',toolkit:'Ma boîte à outils',skillsTitle:'Compétences et technologies',skillsIntro:'Une base solide en développement logiciel, réseaux, systèmes et intégrations.',programming:'Programmation',networkingTitle:'Réseaux',toolsSystems:'Outils et systèmes',aiIntegration:'IA et intégration',aboutEyebrow:'À propos de moi',aboutTitle:'Curieux par nature',education:'Formation et expérience',appliedInformatics:'Informatique Appliquée',expected:'Prévu en 2027',degree:'Bachelier professionnel · Erasmushogeschool Brussel',oneYear:'1 an',jobTitle:'Étudiant en opérations digitales',jobDescription:'Hawaiian Poke Bowl — réponse aux appels téléphoniques et résolution des tickets de support.',languagesInterests:'Langues et centres d’intérêt',french:'Français',dutch:'Néerlandais',english:'Anglais',native:'Langue maternelle',fluent:'Courant',interests:'J’aime la sécurité réseau, les agents IA et l’IA générative, ainsi que démonter et tenter de réparer moi-même des ordinateurs et des téléphones.',connect:'Échangeons',contactTitle:'Une opportunité de stage ?',contactIntro:'Je recherche un stage informatique de 3 mois à partir de février 2027.',emailMe:'M’écrire',callMe:'M’appeler',contactDetailsTitle:'Coordonnées',contactDetailsIntro:'Vous pouvez me contacter via ces canaux.',contactLinkedIn:'Profil LinkedIn',close:'Fermer',footerTagline:'Conçu avec curiosité et un peu de code.'
+  },
+  nl: {
+    navProjects:'Projecten',navSkills:'Vaardigheden',navAbout:'Over mij',navContact:'Contact',language:'Taal',eyebrow:'Toegepaste informatica · Brussel, België',heroTitle:'Nuttige technologie bouwen.',heroSubtitle:'Beschermen wat belangrijk is.',intro:'Ik ben Waïl Zemouri, laatstejaarsstudent Toegepaste Informatica aan de Erasmushogeschool Brussel. Ik zoek een IT-stage van 3 maanden vanaf februari 2027, met interesse in netwerkbeveiliging, softwareontwikkeling en AI-integratie.',exploreWork:'Mijn werk bekijken',contactMe:'Contact opnemen',selectedWork:'Geselecteerd werk',projectsTitle:'Projecten waaraan ik heb bijgedragen',projectsIntro:'Praktische teamprojecten rond netwerkontwerp, integraties, AI-tools en frontendontwikkeling.',networking:'NETWERKEN',aiBackend:'AI & BACKEND',integration:'INTEGRATIE',frontend:'FRONTEND',project1:'Ik hielp een netwerk vanaf nul ontwerpen, vergeleek Cisco- en niet-Cisco-oplossingen en simuleerde het gekozen ontwerp in GNS3. Ik nam ook een leidende rol op mij met focus op netwerkbeveiliging.',project2:'Ik droeg bij aan de backend en het beheer van een AI-ondersteunde tool voor contractanalyse, inclusief risicodetectie en opvolging.',project3:'Ik werkte aan zender- en ontvangercomponenten voor systeemintegratie, droeg bij aan CRM-documentatie en ondersteunde het frontendteam.',project4:'Ik ontwierp en ontwikkelde de frontend van een webapp die studenten aan bedrijven koppelt voor Career Launch, met profielen, swipen en chat.',toolkit:'Mijn toolkit',skillsTitle:'Vaardigheden en technologieën',skillsIntro:'Een brede basis in software, netwerken, systemen en integraties.',programming:'Programmeren',networkingTitle:'Netwerken',toolsSystems:'Tools en systemen',aiIntegration:'AI en integratie',aboutEyebrow:'Een beetje over mij',aboutTitle:'Van nature nieuwsgierig',education:'Opleiding en ervaring',appliedInformatics:'Toegepaste Informatica',expected:'Verwacht in 2027',degree:'Professionele bachelor · Erasmushogeschool Brussel',oneYear:'1 jaar',jobTitle:'Student Digital Operations',jobDescription:'Hawaiian Poke Bowl — telefoongesprekken beantwoord en supporttickets opgelost.',languagesInterests:'Talen en interesses',french:'Frans',dutch:'Nederlands',english:'Engels',native:'Moedertaal',fluent:'Vloeiend',interests:'Ik hou van netwerkbeveiliging, AI-agents en generatieve AI, en van computers en telefoons uit elkaar halen om ze zelf proberen te herstellen.',connect:'Neem contact op',contactTitle:'Een stageplek beschikbaar?',contactIntro:'Ik zoek een IT-stage van 3 maanden vanaf februari 2027.',emailMe:'E-mailen',callMe:'Bellen',contactDetailsTitle:'Contactgegevens',contactDetailsIntro:'Je kunt mij via deze kanalen bereiken.',contactLinkedIn:'LinkedIn-profiel',close:'Sluiten',footerTagline:'Ontworpen met nieuwsgierigheid en een beetje code.'
+  }
+};
+const languageSelect = document.getElementById('language-select');
+const contactDialog = document.getElementById('contact-dialog');
+document.querySelectorAll('[data-open-contact]').forEach((contactButton) => {
+  contactButton.addEventListener('click', (event) => {
+    event.preventDefault();
+    contactDialog.showModal();
+  });
+});
+document.querySelector('[data-close-contact]').addEventListener('click', () => contactDialog.close());
+contactDialog.addEventListener('click', (event) => {
+  if (event.target === contactDialog) contactDialog.close();
+});
+function setLanguage(language) {
+  const copy = translations[language] || translations.en;
+  document.documentElement.lang = language;
+  document.title = language === 'fr' ? 'Waïl Zemouri — Portfolio informatique' : language === 'nl' ? 'Waïl Zemouri — IT-portfolio' : 'Waïl Zemouri — IT Portfolio';
+  document.getElementById('meta-description').content = copy.intro;
+  document.querySelectorAll('[data-i18n]').forEach((element) => {
+    if (!element.querySelector('[data-i18n]')) element.textContent = copy[element.dataset.i18n] || element.textContent;
+  });
+  languageSelect.setAttribute('aria-label', copy.language);
+  document.querySelector('.sr-only').textContent = copy.language;
+  languageSelect.value = language;
+  localStorage.setItem('portfolio-language', language);
+}
+languageSelect.addEventListener('change', (event) => setLanguage(event.target.value));
+document.getElementById('year').textContent = new Date().getFullYear();
+setLanguage(localStorage.getItem('portfolio-language') || 'en');
+</script>
+</body>
+</html>
